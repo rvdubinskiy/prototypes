@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Shopping Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-frame">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <span class="status-dot"></span>
+          <span class="status-dot"></span>
+          <span class="status-bar-icon"></span>
+        </div>
+      </div>
+
+      <header class="header">
+        <button class="chip chip--primary">
+          best 55-inch TV for PS5 under 50.000 liras
+        </button>
+        <h1 class="title">
+          The best 55" TVs under 50.000 liras that are excellent for PS5 gaming
+        </h1>
+        <p class="subtitle">Top Picks for PS5 Gaming</p>
+      </header>
+
+      <main class="chat" id="chat">
+        <section class="message message--assistant">
+          <h2 class="message-label">Best Overall</h2>
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=500&q=80"
+              alt="LG OLED TV"
+            />
+            <div class="product-content">
+              <div class="product-header">
+                <h3>LG OLED55C34LA 4K Ultra HD 55"</h3>
+                <span class="price">49.020 TL</span>
+              </div>
+              <div class="product-tags">
+                <span class="tag">TrendyoI</span>
+                <span class="tag">8 taksit</span>
+              </div>
+              <p class="product-description">
+                Premium gaming TV with perfect blacks and lightning-fast response
+                time. The gold standard for PS5 gaming.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  Why it's great: Flagship 2024 OLED with perfect blacks, 4K at up
+                  to 165Hz, VRR, ALLM, and Dolby Vision gaming support
+                </li>
+                <li>
+                  Ideal for: Immersive cinematic gaming rooms with next-gen
+                  visuals.
+                </li>
+                <li>
+                  Cons: Risk of burn-in with static UI elements
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="message-divider">Alternative</div>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1588436706487-9d55d73a39e3?auto=format&fit=crop&w=500&q=80"
+              alt="Samsung QLED TV"
+            />
+            <div class="product-content">
+              <div class="product-header">
+                <h3>Samsung QN90B 55" Smart TV</h3>
+                <span class="price">46.285 TL</span>
+              </div>
+              <div class="product-tags">
+                <span class="tag">Teknosa</span>
+                <span class="tag">6 taksit</span>
+              </div>
+              <p class="product-description">
+                Exceptional brightness, Mini-LED contrast, and HDR performance for
+                living rooms with ambient light.
+              </p>
+              <ul class="feature-list">
+                <li>Why it's great: Superb HDR highlights and anti-glare filter</li>
+                <li>Ideal for: Bright living rooms and HDR gaming</li>
+                <li>Cons: Local dimming blooming in dark scenes</li>
+              </ul>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="composer">
+        <button class="icon-button" aria-label="Voice input">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.93V21h2v-2.07A7 7 0 0 0 19 12h-2Z"
+            />
+          </svg>
+        </button>
+        <form id="composer-form" class="composer-form">
+          <input
+            type="text"
+            id="composer-input"
+            placeholder="Ask anything"
+            autocomplete="off"
+            required
+          />
+        </form>
+        <button
+          class="icon-button icon-button--accent"
+          aria-label="Send message"
+          form="composer-form"
+          type="submit"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M3.4 20.4 21 12 3.4 3.6 3 10l10 2-10 2z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+        <div class="assistant-avatar" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <circle cx="16" cy="16" r="16" fill="#222" />
+            <path
+              d="M11 12.5a5 5 0 0 1 10 0v1.25c0 1.1.9 2 2 2v1.5c-1.7 0-3 1.3-3 3v1.25c0 1.1-.9 2-2 2h-4a2 2 0 0 1-2-2v-1.25c0-1.7-1.3-3-3-3v-1.5c1.1 0 2-.9 2-2Z"
+              fill="#f6f6f6"
+            />
+          </svg>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
